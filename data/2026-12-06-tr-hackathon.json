@@ -1,0 +1,94 @@
+[
+  {
+    "title": "Hebocon: Kusurlu Robotlar Arenası",
+    "organization": "Tech Istanbul (İBB)",
+    "category": "yarisma",
+    "location": "İstanbul, Tech Istanbul Kayışdağı (Ataşehir)",
+    "work_mode": "yerinde",
+    "country": "Türkiye",
+    "deadline": "2026-12-09",
+    "opens_at": null,
+    "deadline_note": "Son başvuru 9 Aralık 2026 13.00. Seçilen 16 takım 19 Aralık'ta hazırlık atölyesine, 26 Aralık 2026'da yarışma gününe katılır. Tarihler Tech Istanbul'un resmi etkinlik verisinden (api.ibb.gov.tr/techistanbul-backend) doğrulandı.",
+    "apply_url": "https://tech.istanbul/etkinlikler/heboconkusurlurobotlararenasi-",
+    "source_url": "https://tech.istanbul/hebocon",
+    "description": "Teknik mükemmellik yerine yaratıcılığı ve üretmeyi öne çıkaran eğlenceli bir robot yarışması. Seçilen takımlar 19 Aralık'taki hazırlık atölyesinde robotlarını geliştirmeye başlıyor, 26 Aralık'ta Kayışdağı'ndaki arenada yarışıyor. Daha önce robot yapmış olmak gerekmiyor, ödül bilgisi açıklanmamış.",
+    "eligibility": "15–30 yaş arası lise öğrencileri ve mezunları ile lisans/yüksek lisans öğrencileri ve mezunları. 2–4 kişilik takımlar, her takım için tek başvuru.",
+    "tags": [
+      "robotik",
+      "maker",
+      "takım",
+      "istanbul",
+      "ücretsiz"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  {
+    "title": "BozokJam 2026 – 24 Saatte Yapay Zekâ ile Oyun Geliştirme",
+    "organization": "Yozgat Bozok Üniversitesi Oyun Geliştirme Topluluğu",
+    "category": "yarisma",
+    "location": "Yozgat, Bozok Üniversitesi kampüsü",
+    "work_mode": "yerinde",
+    "country": "Türkiye",
+    "deadline": "2026-12-10",
+    "opens_at": null,
+    "deadline_note": "Kayıt formu için resmi sayfada ayrı bir son tarih yok, ancak ElevenLabs kodları için kaydın en geç 10 Aralık 2026 17.00'ye kadar yapılması gerekiyor. Jam 11 Aralık 16.00 ile 12 Aralık 2026 16.00 (TSİ) arasında sürüyor. CompeteRadar etkinliği 'online' gösteriyor ama itch.io'daki resmi sayfa yüz yüze olduğunu söylüyor.",
+    "apply_url": "https://forms.gle/dmBSNRS7oPydCcUeA",
+    "source_url": "https://itch.io/jam/bozokjam-2026",
+    "description": "Takımlar 24 saatte, yapay zekâ araçlarıyla sıfırdan oyun geliştiriyor. Tema açılışta duyuruluyor. Para ödülü yok: tüm katılımcılara 1 ay ElevenLabs Creator, birinci takıma 3 ay Pro, En İyi ElevenLabs Projesi'ne 3 ay Scale planı ve katılım belgesi veriliyor.",
+    "eligibility": "18 yaş ve üzeri herkes. Bozok Üniversitesi öğrencisi olmak gerekmiyor. Takımlar 1–4 kişi.",
+    "tags": [
+      "game jam",
+      "oyun geliştirme",
+      "yapay zekâ",
+      "öğrenci kulübü",
+      "yozgat"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  {
+    "title": "Necat Nasıroğlu Proje Yarışması '27 – \"Bilimin Yansımaları\" Dijital Sanat ve Video Mapping Yarışması",
+    "organization": "Batman Üniversitesi & Necat Nasıroğlu Vakfı",
+    "category": "yarisma",
+    "location": "Batman (eser teslimi çevrim içi; gösterim NABİMER Dijital Müzesi'nde)",
+    "work_mode": "uzaktan",
+    "country": "Türkiye",
+    "deadline": "2027-01-15",
+    "opens_at": null,
+    "deadline_note": "Son başvuru 15 Ocak 2027 (Batman Üniversitesi'nin 22 Ekim 2026 tarihli resmi haberinde yazıyor). Son başvuru saati ve teslim yöntemi şartname sayfasında (batman.edu.tr/Birimler/index.php?s=nnpy27) yer alıyor, ancak bu sayfa taramada boş döndü ve doğrulanamadı.",
+    "apply_url": "https://www.batman.edu.tr/Birimler/index.php?s=nnpy27",
+    "source_url": "https://batman.edu.tr/haberler/necat-nasiroglu-proje-yarismasi-27-bilimin-yansimalari-dijital-sanat-ve-video/19693",
+    "description": "NABİMER Dijital Müzesi'nin dört duvarına ve zeminine yansıtılacak, bilimden (evren, fizik, matematik, veri vb.) ilham alan, en az 10 dakikalık, özgün ses tasarımlı dijital sanat ya da video mapping eseri yarışması. Ödüller 200.000, 75.000 ve 50.000 TL. Kazanan eser müzede kalıcı olarak gösterilecek.",
+    "eligibility": "Dijital sanatçılar, görsel-işitsel tasarımcılar, 3D/VFX/motion/üretken sanat profesyonelleri ve dijital görsel üretimle ilgilenen üniversite öğrencileri. Bireysel/takım koşulu şartnamede yer alıyor.",
+    "tags": [
+      "dijital sanat",
+      "video mapping",
+      "üretken sanat",
+      "yaratıcı teknoloji",
+      "ödüllü"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  {
+    "title": "CampusHack Hackathonu",
+    "organization": "Manisa Celal Bayar Üniversitesi Veri Topluluğu (GSB ÜNİDES desteğiyle)",
+    "category": "yarisma",
+    "location": "Manisa – MCBÜ Şehit Prof. Dr. İlhan Varank Yerleşkesi, Öğrenci Merkezi",
+    "work_mode": "yerinde",
+    "country": "Türkiye",
+    "deadline": null,
+    "opens_at": null,
+    "deadline_note": "Resmi sayfada son başvuru tarihi yazmıyor; başvuru formu açık, kontenjan sınırlı. Etkinlik: 18 Aralık 2026 20.00 – 20 Aralık 2026 21.00 (aralıksız ~48 saat).",
+    "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSe3e1X_VUbs674Aj_3bu6HaxM2A-4ha-Qxy_8BCTF3uiZ9GTw/viewform",
+    "source_url": "https://veri.mcbu.edu.tr/datathon/",
+    "description": "MCBÜ Veri Topluluğu'nun Gençlik ve Spor Bakanlığı ÜNİDES desteğiyle düzenlediği, veri/yazılım/yapay zekâ odaklı 48 saatlik hackathon; tema etkinlik başında açıklanıyor. Dereceye girenlere ödüller ve jüri sunumu var.",
+    "eligibility": "2–4 kişilik takımlar; form şehir dışından katılımcıları da kabul ediyor (diğer üniversite öğrencilerine açık görünüyor). Form T.C. kimlik no istiyor.",
+    "tags": [
+      "hackathon",
+      "veri",
+      "yapay zeka",
+      "manisa",
+      "öğrenci kulübü"
+    ],
+    "verified_at": "2026-12-06"
+  }
+]

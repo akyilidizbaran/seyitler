@@ -1,0 +1,139 @@
+[
+  {
+    "title": "OpenZeka AI Labs Programı – Uzun Dönem İşyeri Eğitimi (4. sınıf)",
+    "organization": "OpenZeka",
+    "category": "uzun_donem_staj",
+    "location": "Ankara",
+    "work_mode": "yerinde",
+    "country": "Türkiye",
+    "deadline": null,
+    "opens_at": null,
+    "deadline_note": "Son başvuru tarihi belirtilmemiş; ilan/paylaşım 11 Aralık 2026 itibarıyla açık görünüyor.",
+    "apply_url": "https://openzeka.com/kariyer/",
+    "source_url": "https://openzeka.com/kariyer/",
+    "description": "NVIDIA Jetson AI Lab eğitimleriyle desteklenen uzun dönem staj programı. Jetson AGX Thor/Orin ve DGX Spark donanımlarında AI ajanlarıyla yazılım geliştirme, LLM/VLM entegrasyonu, API/servis geliştirme ve modellerin farklı donanımlarda optimize edilmesi üzerine çalışılıyor. LinkedIn'de post olarak duyuruldu.",
+    "eligibility": "Üniversite 4. sınıf öğrencileri (işyeri eğitimi kapsamında). Python ile bağımsız yazılım geliştirebilen, yazılım mühendisliği temellerine hakim, AI destekli geliştirme araçlarını etkin kullanan adaylar. Ofisten çalışma (Bilkent CyberPark), sınırlı kontenjan.",
+    "tags": [
+      "uzun dönem staj",
+      "yapay zekâ",
+      "görüntü işleme",
+      "llm",
+      "nvidia",
+      "ankara"
+    ],
+    "verified_at": "2026-12-11"
+  },
+  {
+    "title": "Software Engineering Intern (Long-Term, 6 ay, ücretli)",
+    "organization": "208 Software Solutions",
+    "category": "uzun_donem_staj",
+    "location": "İstanbul",
+    "work_mode": "hibrit",
+    "country": "Türkiye",
+    "deadline": null,
+    "opens_at": null,
+    "deadline_note": "Son başvuru tarihi belirtilmemiş; ilan/paylaşım 11 Aralık 2026 itibarıyla açık görünüyor.",
+    "apply_url": "https://www.linkedin.com/jobs/view/4493824114/",
+    "source_url": "https://www.linkedin.com/jobs/view/4493824114/",
+    "description": "Özel yazılım, entegrasyon ve AI ürünleri geliştiren 208 Software Solutions'ta 6 aylık ücretli staj. Web uygulamaları, backend servisleri veya entegrasyonlarda çalışma; bug inceleme, test yazma ve AI kodlama ajanlarıyla geliştirme. Ağırlıklı uzaktan, haftada en az bir gün İstanbul ofisinde. Kurucunun LinkedIn postuyla duyuruldu.",
+    "eligibility": "Yazılım geliştirmeye ilgi duyan öğrenciler; 6 ay boyunca çalışabilecek olmak gerekiyor.",
+    "tags": [
+      "uzun dönem staj",
+      "yazılım",
+      "yapay zekâ",
+      "ücretli",
+      "istanbul"
+    ],
+    "verified_at": "2026-12-11"
+  },
+  {
+    "title": "Junior Software Engineer",
+    "organization": "put.io",
+    "category": "yeni_mezun",
+    "location": "İstanbul",
+    "work_mode": "hibrit",
+    "country": "Türkiye",
+    "deadline": null,
+    "opens_at": null,
+    "deadline_note": "Son başvuru tarihi belirtilmemiş; ilan/paylaşım 11 Aralık 2026 itibarıyla açık görünüyor.",
+    "apply_url": "https://www.linkedin.com/jobs/view/4500888228/",
+    "source_url": "https://www.linkedin.com/jobs/view/4500888228/",
+    "description": "2009'dan beri dosya indirme/streaming hizmeti veren 7 kişilik put.io ekibinde junior yazılım mühendisi. API'den depolama katmanına yeni özellikler, petabayt ölçekli dağıtık sistemler, izleme ve deploy otomasyonu. Günlük iş Python ağırlıklı. Başta haftada 2–3 gün Workinton ofisinde yüz yüze çalışma.",
+    "eligibility": "Junior seviye; ilanda deneyim yılı şartı belirtilmemiş.",
+    "tags": [
+      "yeni mezun",
+      "yazılım",
+      "backend",
+      "python",
+      "dağıtık sistemler",
+      "istanbul"
+    ],
+    "verified_at": "2026-12-11"
+  },
+  {
+    "title": "Yazılım Geliştirme ve Yapay Zekâ Stajyeri",
+    "organization": "MindScala AI",
+    "category": "staj",
+    "location": "Çorlu, Tekirdağ",
+    "work_mode": "hibrit",
+    "country": "Türkiye",
+    "deadline": null,
+    "opens_at": null,
+    "deadline_note": "Son başvuru tarihi belirtilmemiş; ilan/paylaşım 11 Aralık 2026 itibarıyla açık görünüyor.",
+    "apply_url": "https://www.linkedin.com/jobs/view/4499145650/",
+    "source_url": "https://www.linkedin.com/jobs/view/4499145650/",
+    "description": "MindScala'da web tabanlı uygulama geliştirme, yapay zekâ ve API entegrasyonları, test süreçleri ile veri analizi ve otomasyon projelerine destek.",
+    "eligibility": "Bilgisayar/yazılım mühendisliği, bilgisayar programcılığı, YBS veya ilgili bölümlerde öğrenci ya da yeni mezun; en az bir programlama dilinde temel bilgi.",
+    "tags": [
+      "staj",
+      "yazılım",
+      "yapay zekâ",
+      "tekirdağ"
+    ],
+    "verified_at": "2026-12-11"
+  },
+  {
+    "title": "Yapay Zekâ & Bilgisayarlı Görü Stajyeri (Kısa / Uzun Dönem)",
+    "organization": "Neuromat Yazılım ve Donanım Teknolojileri",
+    "category": "staj",
+    "location": "Mersin Üniversitesi Teknopark, Mersin",
+    "work_mode": "yerinde",
+    "country": "Türkiye",
+    "deadline": null,
+    "opens_at": null,
+    "deadline_note": "Son başvuru tarihi belirtilmemiş; ilan/paylaşım 11 Aralık 2026 itibarıyla açık görünüyor.",
+    "apply_url": "mailto:info@neuromat.com.tr",
+    "source_url": null,
+    "description": "Neuromat Ar-Ge ekibinde makine/derin öğrenme, OpenCV tabanlı görüntü ve video işleme, nesne tespiti/sınıflandırma/takip ve gerçek zamanlı kamera akışları üzerine staj. Başvuru CV, GitHub ve projelerle e-posta ile yapılıyor. LinkedIn'de post olarak duyuruldu.",
+    "eligibility": "Bilgisayar, yazılım veya yapay zekâ mühendisliği öğrencileri; temel Python bilgisi, OpenCV/PyTorch/TensorFlow öğrenmeye istekli.",
+    "tags": [
+      "staj",
+      "yapay zekâ",
+      "bilgisayarlı görü",
+      "mersin"
+    ],
+    "verified_at": "2026-12-11"
+  },
+  {
+    "title": "Yazılım Mühendisliği Stajyeri (Zorunlu Staj)",
+    "organization": "Aurora Solution",
+    "category": "staj",
+    "location": "Teknopark İstanbul",
+    "work_mode": "bilinmiyor",
+    "country": "Türkiye",
+    "deadline": null,
+    "opens_at": null,
+    "deadline_note": "Son başvuru tarihi belirtilmemiş; ilan/paylaşım 11 Aralık 2026 itibarıyla açık görünüyor.",
+    "apply_url": "https://crm.auroratechzone.com/careers/yazlm-muhendisligi-stajyeri",
+    "source_url": "https://crm.auroratechzone.com/careers/yazlm-muhendisligi-stajyeri",
+    "description": "Teknopark İstanbul'daki Aurora Solution'da backend, frontend, yapay zekâ, veri analizi, QA ve UI/UX alanlarında deneyim kazanılabilecek staj. LinkedIn'de post olarak duyuruldu.",
+    "eligibility": "Zorunlu stajı olan yazılım/bilgisayar mühendisliği öğrencileri.",
+    "tags": [
+      "staj",
+      "yazılım",
+      "yapay zekâ",
+      "istanbul"
+    ],
+    "verified_at": "2026-12-11"
+  }
+]
